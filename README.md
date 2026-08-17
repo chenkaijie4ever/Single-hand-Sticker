@@ -1,3 +1,5 @@
+
+
 # About Single-hand-Sticker
 A sticker view, just like MeiTuXiuXiu,  which can be scaled、rotated and moved with single finger or both hands. 
 
@@ -30,6 +32,8 @@ you can control the sticker's appearance like this
     sticker.enabledBorder = YES; // show or hide the border line
 
 ```
+
+Both `enabledControl` and `enabledBorder` default to `YES`.
 
 you even can custom the sticker view through the delegate
 
@@ -82,5 +86,3 @@ chenkaijie4ever@gmail.com
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
-
